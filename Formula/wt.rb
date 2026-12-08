@@ -1,25 +1,25 @@
 class Wt < Formula
   desc "A CLI for Git worktree management, designed for parallel AI agent workflows"
   homepage "https://worktrunk.dev"
-  version "0.83.0"
+  version "0.84.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/max-sixty/worktrunk/releases/download/v0.83.0/worktrunk-aarch64-apple-darwin.tar.xz"
-      sha256 "5e489089672b553b6277595875ef3479df011755153021c84def90eddaeef7b8"
+      url "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-apple-darwin.tar.xz"
+      sha256 "ab996216f12c57803a791cdd94b19b46bc3110c9ae09149512be82bac9f8bed6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/max-sixty/worktrunk/releases/download/v0.83.0/worktrunk-x86_64-apple-darwin.tar.xz"
-      sha256 "9e7f92a037b7dc8cb216a0f323ece11d7ee813572a7762d62fb36c88f33ba917"
+      url "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-x86_64-apple-darwin.tar.xz"
+      sha256 "bf025e6f29efed1186825829f78c02fb7745d88dca6368886fb503ded7b9110d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/max-sixty/worktrunk/releases/download/v0.83.0/worktrunk-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "92c68827a18b037c608b7728bcf7ce1d594771ac814bec7412a35129f276d4ae"
+      url "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "a6435cc395fe5ac246dbf99285c7dae954f0c267cb2d8b9b3407ca882388498a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/max-sixty/worktrunk/releases/download/v0.83.0/worktrunk-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "e0dd5e5eb365890ddc7b255183c227e441fbb7da04cab5b72e54fa80fd21818b"
+      url "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "6a6b2fe1fc630f94402b931b7120c8feecd6d10761c6f36b3aa913c041c61fd5"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
